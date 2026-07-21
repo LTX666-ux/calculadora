@@ -1,0 +1,64 @@
+.fondo{
+    background: linear-gradient(to right,rgb(0, 153, 255),rgb(2, 248, 2))
+}
+
+.texto{
+    text-align: center;
+    color:red;
+}
+.tamaño{
+    transform: scale(1.1)
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculadora{
+    background-color: aqua;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: 350px;
+    max-width: 100%;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    gap: .2rem;
+}
+
+.pantalla{
+    grid-column: 1/5;
+    background-color: blue;
+    font-size: 2rem;
+    padding: 1.5rem;
+    color: black;
+    border-radius: .5rem;
+    margin-bottom: 1rem;
+    font-family: monospace;
+    font-weight: 600;
+}
+
+.btn{
+    background-color: greenyellow;
+    color:black;
+    border:.8;
+    padding: 1.5rem .5rem;
+justify-content: center;
+align-items: center;
+cursor:pointer;
+}
+
+.btn:hover{
+    background-color: blueviolet;
+
+}
+
+#cero{
+    grid-column: span 2;
+
+}
+#igual{
+    grid-row: span 2;
+}
